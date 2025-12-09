@@ -1,0 +1,18 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.card-header {
+  font-weight: 600;
+}
+
+table.table th,
+table.table td {
+  text-align: center;
+}
+
+footer.footer {
+  font-size: 0.9rem;
+}
+
+
